@@ -1433,5 +1433,12 @@
     "source": "zenquotes",
     "sourceUrl": "https://zenquotes.io/",
     "timezone": "Asia/Seoul"
+  },
+  "2026-12-01": {
+    "text": "He who knows how to wait need make no concessions.",
+    "author": "Sigmund Freud",
+    "source": "zenquotes",
+    "sourceUrl": "https://zenquotes.io/",
+    "timezone": "Asia/Seoul"
   }
 }

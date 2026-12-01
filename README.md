@@ -46,9 +46,9 @@ chore(quote): "Great things are done by a series of small things…" 명언을 �
 ## 자동 기록 현황
 
 <!-- AUTO:QUOTE_STATUS:START -->
-- 마지막 기록일: 2026-11-30
-- 총 기록 수: 205
-- 최근 명언: My definition of success is control.
+- 마지막 기록일: 2026-12-01
+- 총 기록 수: 206
+- 최근 명언: He who knows how to wait need make no concessions.
 <!-- AUTO:QUOTE_STATUS:END -->
 
 ## 출처

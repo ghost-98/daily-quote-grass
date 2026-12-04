@@ -46,9 +46,9 @@ chore(quote): "Great things are done by a series of small things…" 명언을 �
 ## 자동 기록 현황
 
 <!-- AUTO:QUOTE_STATUS:START -->
-- 마지막 기록일: 2026-12-04
-- 총 기록 수: 208
-- 최근 명언: The greatest value of a picture is when it forces us to notice what we never expected to see.
+- 마지막 기록일: 2026-12-05
+- 총 기록 수: 209
+- 최근 명언: He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all.
 <!-- AUTO:QUOTE_STATUS:END -->
 
 ## 출처

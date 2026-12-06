@@ -46,9 +46,9 @@ chore(quote): "Great things are done by a series of small things…" 명언을 �
 ## 자동 기록 현황
 
 <!-- AUTO:QUOTE_STATUS:START -->
-- 마지막 기록일: 2026-12-06
-- 총 기록 수: 210
-- 최근 명언: From morning till night, we should never rely on a single thing.
+- 마지막 기록일: 2026-12-07
+- 총 기록 수: 211
+- 최근 명언: 꾸준함은 큰 결심보다 자주 이긴다.
 <!-- AUTO:QUOTE_STATUS:END -->
 
 ## 출처

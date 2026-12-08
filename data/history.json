@@ -1475,5 +1475,12 @@
     "source": "fallback",
     "sourceUrl": null,
     "timezone": "Asia/Seoul"
+  },
+  "2026-12-08": {
+    "text": "Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service.",
+    "author": "Earl Nightingale",
+    "source": "zenquotes",
+    "sourceUrl": "https://zenquotes.io/",
+    "timezone": "Asia/Seoul"
   }
 }

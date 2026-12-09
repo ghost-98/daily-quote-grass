@@ -46,9 +46,9 @@ chore(quote): "Great things are done by a series of small things…" 명언을 �
 ## 자동 기록 현황
 
 <!-- AUTO:QUOTE_STATUS:START -->
-- 마지막 기록일: 2026-12-08
-- 총 기록 수: 212
-- 최근 명언: Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service.
+- 마지막 기록일: 2026-12-09
+- 총 기록 수: 213
+- 최근 명언: Stop wasting time defending your problems and work on addressing them instead.
 <!-- AUTO:QUOTE_STATUS:END -->
 
 ## 출처

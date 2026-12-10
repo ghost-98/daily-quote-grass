@@ -46,9 +46,9 @@ chore(quote): "Great things are done by a series of small things…" 명언을 �
 ## 자동 기록 현황
 
 <!-- AUTO:QUOTE_STATUS:START -->
-- 마지막 기록일: 2026-12-09
-- 총 기록 수: 213
-- 최근 명언: Stop wasting time defending your problems and work on addressing them instead.
+- 마지막 기록일: 2026-12-10
+- 총 기록 수: 214
+- 최근 명언: It's much better to do good in a way that no one knows anything about it.
 <!-- AUTO:QUOTE_STATUS:END -->
 
 ## 출처

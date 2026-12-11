@@ -46,9 +46,9 @@ chore(quote): "Great things are done by a series of small things…" 명언을 �
 ## 자동 기록 현황
 
 <!-- AUTO:QUOTE_STATUS:START -->
-- 마지막 기록일: 2026-12-10
-- 총 기록 수: 214
-- 최근 명언: It's much better to do good in a way that no one knows anything about it.
+- 마지막 기록일: 2026-12-11
+- 총 기록 수: 215
+- 최근 명언: Nothing is really work unless you would rather be doing something else.
 <!-- AUTO:QUOTE_STATUS:END -->
 
 ## 출처

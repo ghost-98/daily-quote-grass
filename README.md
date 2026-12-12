@@ -46,9 +46,9 @@ chore(quote): "Great things are done by a series of small things…" 명언을 �
 ## 자동 기록 현황
 
 <!-- AUTO:QUOTE_STATUS:START -->
-- 마지막 기록일: 2026-12-11
-- 총 기록 수: 215
-- 최근 명언: Nothing is really work unless you would rather be doing something else.
+- 마지막 기록일: 2026-12-12
+- 총 기록 수: 216
+- 최근 명언: If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes.
 <!-- AUTO:QUOTE_STATUS:END -->
 
 ## 출처

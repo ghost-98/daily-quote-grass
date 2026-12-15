@@ -46,9 +46,9 @@ chore(quote): "Great things are done by a series of small things…" 명언을 �
 ## 자동 기록 현황
 
 <!-- AUTO:QUOTE_STATUS:START -->
-- 마지막 기록일: 2026-12-14
-- 총 기록 수: 218
-- 최근 명언: A goal is a dream with a deadline.
+- 마지막 기록일: 2026-12-15
+- 총 기록 수: 219
+- 최근 명언: You are not only responsible for what you say, but also for what you do not say.
 <!-- AUTO:QUOTE_STATUS:END -->
 
 ## 출처

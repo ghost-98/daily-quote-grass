@@ -46,9 +46,9 @@ chore(quote): "Great things are done by a series of small things…" 명언을 �
 ## 자동 기록 현황
 
 <!-- AUTO:QUOTE_STATUS:START -->
-- 마지막 기록일: 2026-12-17
-- 총 기록 수: 221
-- 최근 명언: A dream you dream alone is only a dream. A dream you dream together is reality.
+- 마지막 기록일: 2026-12-18
+- 총 기록 수: 222
+- 최근 명언: Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy.
 <!-- AUTO:QUOTE_STATUS:END -->
 
 ## 출처

@@ -46,9 +46,9 @@ chore(quote): "Great things are done by a series of small things…" 명언을 �
 ## 자동 기록 현황
 
 <!-- AUTO:QUOTE_STATUS:START -->
-- 마지막 기록일: 2026-12-24
-- 총 기록 수: 228
-- 최근 명언: You are not only responsible for what you say, but also for what you do not say.
+- 마지막 기록일: 2026-12-25
+- 총 기록 수: 229
+- 최근 명언: In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists.
 <!-- AUTO:QUOTE_STATUS:END -->
 
 ## 출처

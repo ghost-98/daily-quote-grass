@@ -46,9 +46,9 @@ chore(quote): "Great things are done by a series of small things…" 명언을 �
 ## 자동 기록 현황
 
 <!-- AUTO:QUOTE_STATUS:START -->
-- 마지막 기록일: 2026-12-25
-- 총 기록 수: 229
-- 최근 명언: In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists.
+- 마지막 기록일: 2026-12-26
+- 총 기록 수: 230
+- 최근 명언: Change is hardest at the beginning, messiest in the middle and best at the end.
 <!-- AUTO:QUOTE_STATUS:END -->
 
 ## 출처

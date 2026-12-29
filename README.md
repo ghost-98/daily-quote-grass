@@ -46,9 +46,9 @@ chore(quote): "Great things are done by a series of small things…" 명언을 �
 ## 자동 기록 현황
 
 <!-- AUTO:QUOTE_STATUS:START -->
-- 마지막 기록일: 2026-12-28
-- 총 기록 수: 232
-- 최근 명언: It's your life-but only if you make it so.
+- 마지막 기록일: 2026-12-29
+- 총 기록 수: 233
+- 최근 명언: The difference between winning and losing is most often not quitting.
 <!-- AUTO:QUOTE_STATUS:END -->
 
 ## 출처

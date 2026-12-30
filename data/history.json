@@ -1636,5 +1636,12 @@
     "source": "zenquotes",
     "sourceUrl": "https://zenquotes.io/",
     "timezone": "Asia/Seoul"
+  },
+  "2026-12-31": {
+    "text": "Failure is feedback. Learn from it and move on.",
+    "author": "Jack Butcher",
+    "source": "zenquotes",
+    "sourceUrl": "https://zenquotes.io/",
+    "timezone": "Asia/Seoul"
   }
 }

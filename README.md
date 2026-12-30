@@ -46,9 +46,9 @@ chore(quote): "Great things are done by a series of small things…" 명언을 �
 ## 자동 기록 현황
 
 <!-- AUTO:QUOTE_STATUS:START -->
-- 마지막 기록일: 2026-12-30
-- 총 기록 수: 234
-- 최근 명언: The difference between winning and losing is most often not quitting.
+- 마지막 기록일: 2026-12-31
+- 총 기록 수: 235
+- 최근 명언: Failure is feedback. Learn from it and move on.
 <!-- AUTO:QUOTE_STATUS:END -->
 
 ## 출처

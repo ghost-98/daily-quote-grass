@@ -46,9 +46,9 @@ chore(quote): "Great things are done by a series of small things…" 명언을 �
 ## 자동 기록 현황
 
 <!-- AUTO:QUOTE_STATUS:START -->
-- 마지막 기록일: 2026-12-31
-- 총 기록 수: 235
-- 최근 명언: Failure is feedback. Learn from it and move on.
+- 마지막 기록일: 2027-01-01
+- 총 기록 수: 236
+- 최근 명언: If the grass is greener on the other side, maybe that's because you're not taking good care of your grass.
 <!-- AUTO:QUOTE_STATUS:END -->
 
 ## 출처

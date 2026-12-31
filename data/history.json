@@ -1643,5 +1643,12 @@
     "source": "zenquotes",
     "sourceUrl": "https://zenquotes.io/",
     "timezone": "Asia/Seoul"
+  },
+  "2027-01-01": {
+    "text": "If the grass is greener on the other side, maybe that's because you're not taking good care of your grass.",
+    "author": "Unknown",
+    "source": "zenquotes",
+    "sourceUrl": "https://zenquotes.io/",
+    "timezone": "Asia/Seoul"
   }
 }

@@ -1650,5 +1650,12 @@
     "source": "zenquotes",
     "sourceUrl": "https://zenquotes.io/",
     "timezone": "Asia/Seoul"
+  },
+  "2027-01-02": {
+    "text": "Most people achieved their greatest success one step beyond what looked like their greatest failure.",
+    "author": "Brian Tracy",
+    "source": "zenquotes",
+    "sourceUrl": "https://zenquotes.io/",
+    "timezone": "Asia/Seoul"
   }
 }
